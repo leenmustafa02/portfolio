@@ -5,172 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Leen Mustafa, Data Analyst and Digital Skills Trainer. Explore selected work in recruitment analytics and skills demand.">
   <meta name="theme-color" content="#f3f6fb">
-  <title>Leen Mustafa | Data Analyst &amp; Digital Skills Trainer</title>
-  <style>
-:root {
-  color-scheme: light;
-  --canvas: #f3f6fb;
-  --white: #fff;
-  --ink: #14213e;
-  --muted: #455471;
-  --blue: #244dcc;
-  --line: #d7e0ef;
-  --night: #101c37;
-}
-
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
-img { display: block; max-width: 100%; }
-a { color: var(--blue); text-underline-offset: .19em; }
-a:focus-visible, summary:focus-visible { outline: 3px solid #5876eb; outline-offset: 4px; }
-.shell { width: min(100% - 3rem, 74rem); margin-inline: auto; }
-.skip { position: fixed; top: .75rem; left: 1rem; z-index: 2; padding: .5rem 1rem; background: white; transform: translateY(-200%); }
-.skip:focus { transform: none; }
-.site-header, nav, .actions { display: flex; align-items: center; flex-wrap: wrap; }
-.site-header { justify-content: space-between; gap: .85rem 2rem; padding-block: 1.25rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .7rem; font-weight: 750; }
-.wordmark span { display: grid; place-items: center; width: 2.15rem; height: 2.15rem; border-radius: .55rem; background: var(--blue); color: white; font-size: .79rem; }
-.site-header a { color: var(--ink); text-decoration: none; }
-nav { gap: .35rem clamp(.85rem, 3vw, 2.25rem); }
-nav a { font-size: .94rem; }
-nav a:hover { color: var(--blue); text-decoration: underline; }
-
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 29%); align-items: center; gap: clamp(2rem, 6vw, 5rem); padding: clamp(2rem, 6vw, 5.25rem) clamp(1.5rem, 5vw, 4.5rem); border-radius: 1.5rem; background: var(--night); color: white; }
-.label { margin: 0 0 .85rem; color: var(--blue); font-size: .9rem; font-weight: 720; }
-.hero .label { color: #b6c8ff; }
-h1, h2, h3, p, figure { margin: 0; }
-h1, h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: -.052em; line-height: 1.04; }
-h1 { font-size: clamp(3.4rem, 8.4vw, 7.7rem); }
-h1 span { color: #a9beff; }
-h2 { font-size: clamp(2.25rem, 5.1vw, 4.1rem); }
-h3 { font-size: clamp(1.35rem, 2.4vw, 1.9rem); line-height: 1.18; letter-spacing: -.025em; }
-.intro { max-width: 34rem; margin-top: 1.25rem; font-size: clamp(1rem, 2.1vw, 1.25rem); color: #d7e2f9; }
-.actions { gap: .65rem; }
-.hero .actions { margin-top: 1.65rem; }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.8rem; border: 1px solid transparent; border-radius: .55rem; padding: .55rem 1rem; font-weight: 700; text-decoration: none; }
-.primary { background: #bbcdff; color: #102454; }
-.primary:hover { background: #d6e1ff; }
-.secondary { border-color: #7183a7; color: white; }
-.secondary:hover { background: #263855; }
-.portrait-panel { width: min(100%, 16.5rem); justify-self: end; padding: .65rem; border: 1px solid #67799b; border-radius: 1.1rem; background: #203150; }
-.portrait-panel img { aspect-ratio: 1; width: 100%; height: auto; border-radius: .68rem; }
-.portrait-caption { padding: .7rem .35rem .25rem; }
-.portrait-caption strong, .portrait-caption span { display: block; }
-.portrait-caption strong { font-size: .93rem; }
-.portrait-caption span { color: #c3d0ec; font-size: .87rem; }
-
-.section { padding-block: clamp(3rem, 7vw, 6rem); }
-.project { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr); align-items: center; gap: clamp(1.4rem, 4vw, 3.25rem); padding: clamp(1.1rem, 3.2vw, 2.5rem); margin-top: 1.25rem; background: var(--white); border: 1px solid var(--line); border-radius: 1.1rem; }
-.project:first-of-type { margin-top: 1.65rem; }
-.project-copy > p:not(.label), .bio-grid p { color: var(--muted); margin-top: .85rem; }
-details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .8rem; }
-summary { cursor: pointer; color: var(--blue); font-weight: 700; }
-details ul { padding-inline-start: 1.25rem; color: var(--muted); margin-bottom: 0; }
-details p { margin-top: .6rem; color: var(--muted); }
-
-.project-figure { border-radius: .85rem; padding: clamp(.85rem, 2.2vw, 1.65rem); }
-.project-figure figcaption { font-weight: 730; margin-bottom: 1rem; }
-.dashboard { background: #e9efff; color: #172c60; }
-.dashboard-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
-.dashboard-layout div { display: flex; flex-direction: column; justify-content: space-between; gap: .25rem; padding: .65rem .7rem; background: #fff; border-radius: .5rem; border: 1px solid #d7e1f9; }
-.dashboard-layout .dash-main { grid-column: 1 / -1; background: #244dcc; color: #fff; }
-.dashboard-layout strong { font-size: .9rem; }
-.dashboard-layout span, .dashboard-layout p { font-size: .84rem; }
-.dashboard-layout .dash-main strong { font-size: 1.23rem; }
-.chart { background: #14284c; color: #f9fbff; }
-.chart figcaption span { display: block; color: #bdcdec; font-weight: 400; font-size: .86rem; }
-.bars { padding: 0; margin: 0; list-style: none; display: grid; gap: .7rem; }
-.bars li { display: grid; grid-template-columns: minmax(6.8rem, 1.3fr) minmax(0, 1fr) 1.55rem; gap: .6rem; align-items: center; font-size: .88rem; line-height: 1.35; }
-.bars strong { text-align: right; font-variant-numeric: tabular-nums; }
-.track { display: block; overflow: hidden; border-radius: .25rem; background: #304361; height: .63rem; }
-.track i { display: block; width: var(--value); height: 100%; background: #a4baff; border-radius: inherit; }
-
-.bio-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 5rem); border-top: 1px solid var(--line); }
-.bio-grid h2 { font-size: clamp(2.15rem, 4.2vw, 3.35rem); }
-.tools { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.25rem 0 0; list-style: none; }
-.tools li { font-size: .9rem; padding: .2rem .65rem; border: 1px solid #cdd9f0; border-radius: .4rem; background: #eaf0ff; }
-.credentials-title { margin-top: 1.45rem; font-size: 1.2rem; }
-.credentials { margin: .65rem 0 1rem; }
-.credentials div { display: grid; grid-template-columns: 6.1rem 1fr; gap: .65rem; padding-block: .65rem; border-bottom: 1px solid var(--line); }
-.credentials dt { font-weight: 700; }
-.credentials dd { margin: 0; color: var(--muted); }
-.text-link { font-weight: 700; }
-.footer { background: var(--night); color: white; }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem 2rem; padding-block: clamp(2rem, 5vw, 4rem); }
-.footer p { margin-top: .6rem; color: #d7e2f9; }
-
-@media (max-width: 48rem) {
-  .project, .bio-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 38rem) {
-  .shell { width: calc(100% - 2rem); }
-  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
-  .portrait-panel { justify-self: start; max-width: 11rem; }
-}
-@media (max-width: 23rem) {
-  .credentials div { grid-template-columns: 1fr; gap: .1rem; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
-
-/* Palette and overlapping arcs from the LinkedIn banner. */
-:root { --canvas:#fcf8f6; --ink:#432f3b; --muted:#665361; --blue:#824655; --line:#e6d8db; --night:#483442; }
-.hero {background:#fbf3f1 url(banner-art.webp) no-repeat right center;background-size:auto 100%;color:var(--ink);}
-.hero-copy {background:linear-gradient(90deg,#fbf3f1 80%,transparent);padding-right:1rem;}
-h1,h2 {font-family:Didot,"Bodoni MT","Times New Roman",serif;font-weight:400;letter-spacing:-.035em;}
-h1 {color:#855660;}
-.hero .label,.intro {color:#634952;}
-.primary,.dashboard-layout .dash-main {background:#804753;color:white;}
-.primary:hover {background:#673641;}
-.hero .secondary {color:#684451;border-color:#a27c85;}
-.hero .secondary:hover,.tools li,.dashboard {background:#f2e6eb;}
-.portrait-panel {background:#fff9f7;border-color:#dfcfd4;}
-.portrait-caption span {color:#705c66;}
-.dashboard {color:#493542;}
-.dashboard-layout div,.tools li {border-color:#dfcfd4;}
-.chart {background:#483745;}
-.track {background:#6a5464;}
-.track i {background:#e5b9d2;}
-.chart figcaption span,.footer p {color:#f0dfe7;}
-@media(max-width:38rem){.hero {background-size:auto 52%;background-position:right bottom;}.hero-copy{background:#fbf3f1;}}
-
-
-.portrait-panel {background:transparent;border:0;padding:0;text-align:center;}
-.portrait-panel img {width:min(100%,12rem);margin:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #fff9f7;box-shadow:0 6px 22px #67434d20;}
-.company-mark {width:4rem;height:auto;display:block;margin-bottom:.65rem;}
-@media(max-width:46rem){
-  .shell {width:min(calc(100% - 1.5rem),40rem);}
-  .site-header {display:grid;gap:.3rem;padding:.7rem 0;}
-  nav {display:flex;justify-content:space-between;}
-  nav a {min-height:44px;display:inline-flex;align-items:center;}
-  .hero {display:flex;flex-direction:column;gap:.8rem;padding:1.5rem 1rem;text-align:center;background-size:auto 100%;background-image:linear-gradient(#fff9f7bb,#fff9f7e5),url(banner-art.webp);}
-  .hero-copy {display:contents;}
-  .portrait-panel {order:-2;max-width:none;width:auto;}
-  .portrait-panel img {width:6rem;height:6rem;}
-  .portrait-caption {display:none;}
-  .hero h1 {order:-1;font-size:clamp(2.65rem,10vw,4rem);}
-  .hero .label,.hero .intro,.hero .actions {margin:0;}
-  .hero .actions {justify-content:center;}
-  .hero .intro {max-width:33ch;}
-  .section {padding-block:2rem;}
-  .project {padding:1rem;gap:1rem;}
-  .bars li {grid-template-columns:minmax(6rem,1fr) minmax(2rem,.7fr) 1.25rem;}
-  summary {padding-block:.4rem;}
-}
-</style>
-</head>
+  <title>Home | Leen Mustafa</title>
+  <link rel="stylesheet" href="portfolio.css"></head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header shell">
-    <a class="wordmark" href="#top"><span aria-hidden="true">LM</span> Leen Mustafa</a>
+    <a class="wordmark" href="index.html"><span aria-hidden="true">LM</span> Leen Mustafa</a>
     <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#training">Training</a>
-      <a href="#contact">Contact</a>
-    </nav>
+      <a href="index.html" aria-current="page">Home</a><a href="resume.html">Résumé</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
   </header>
 
   <main class="shell" id="main">
@@ -180,9 +22,9 @@ h1 {color:#855660;}
         <h1 id="name">Leen Mustafa</h1>
         <p class="intro">I analyze how candidates and employers use Wazifni, build Power BI dashboards, and teach Excel in Arabic and English.</p>
         <div class="actions">
-          <a class="button primary" href="#projects">Explore my work</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
-        </div>
+          <a class="button primary" href="projects.html">Explore my work</a>
+          <a class="button secondary" href="resume.html">Read my résumé</a>
+        <a class="button secondary on-light" href="Leen-Mustafa-CV.pdf" download>Download CV (PDF)</a></div>
       </div>
       <div class="portrait-panel">
         <img src="portrait.webp" width="480" height="480" alt="Leen Mustafa" fetchpriority="high">
@@ -193,94 +35,7 @@ h1 {color:#855660;}
       </div>
     </section>
 
-    <section id="projects" class="section" aria-labelledby="project-title">
-      <h2 id="project-title">Selected data projects</h2>
+    <section class="section"><h2>About me</h2><p class="intro">I’m an Information Technology Engineering student at Syrian Virtual University. My work connects recruitment analytics, workflow automation, and digital skills training. I’m based in Syria and open to relocating worldwide.</p></section></main>
 
-      <article class="project">
-        <div class="project-copy">
-          <img class="company-mark" alt="" src="data:image/webp;base64,UklGRgQEAABXRUJQVlA4WAoAAAAQAAAAUQAAJwAAQUxQSGsCAAABoERt2/FIeoL/b9u2bdu23Z1Tbdu2bdu2O2hrbKNt478Xf06ltJtZRMQE6P8ZTSOGcVZYe9m3uHCMUuUDwJM2USLDzO6G5CjSJG040s/oZYSWaLuNF4WjwlaorQTbPtA8HBuhcWiKu9XGyqiwjs/VNRxoFI6VUDcC5Npqux5LcpmmJNMtuUzDIaVMKZluOUzDMEy30k3s5DTO8rJXErfpUIqUktJM6OqKgGpD424F7sSRmvt9DdTDvzdRnH3+ja7sO+892LnefyRRLZ/X6/XtjO05fTT7yte8uVB9k3/bxnv31iWT59TJnKHFuca42Ntht0OqAGvlh1JFYGOSLwj6KoUH+734c6H4lwCenwi6RHOgZGglP8IYYyf1JcX+ius5H8HQLlCvP3wz9ww8Tl35yJFXsMo5m/dFV7zkTaDud1gHN7/jV3Man4uH1hRgdNxmTklayMOpFpzdyb2Ux3hWSHFu8DiTVP8115JqDh+KugJ8mzjBL9w1dZqnCadGSCULYIyC1rV4z8NPnz5xUAH+jC/ttmX7g3/yKYi8fBMn3i+ck/ZEWOIfbYwLkuxPYMiXQHdt5cOAVNUe8DhD3DOwMH8Bc7bNxzfx4v/CeWlfhKmTZWO8S5K2wcuM6+FlLtW34Ld38DhFX+Dj5+dZp/OxqPx8Gy/+r1ywPUs4FSsi1Pse8HKq09YRAuoAPpecMyyw3vE8xWzsH7LPgGK6wg/x4v+BVzrIq4QzoEREKEv3yQMKKmiSrmHllLRrWBlJqjdvft3q3dvFKhrWrVs3T8f4Rbt3Tqp63Zu63S2615Gqdm9vFA3rmixC/mMOAFZQOCByAQAA8AgAnQEqUgAoAD5tMJJHJCKhoSjzPsCADYlAGS2ulmb1AbZ3nqtMW9ADwgPhjIg0QUfLni41tUafOnqfr+dVxpc1OpgaHy0M2UrgAm2udgAA/v7Mst/4mLg8em8v/v32vnP4gF0fgMxN/dJfZ4ZmGH/0MJJ2Lxz59gnTq2yYUZcx1oodVo/KWBWdUviWO9Mc/8VmIFpWXF/7VyJFuidrBudfr8q7UchSeRg5XUtq9+cd9k+/m7MQ2IpfbrZ9V2v/FBZnLxTJ5gibbqI/rASKmYtlndyL65V/u8OxzC3HVI7TuUUOf6EBRuQs8//4Cf3/sI13oi+3yftDnXa8Bp3ILmPZVttvGesX/c3PhuCDTVklTKH8Mn0SDgEtnpMzA6zZ9QzphW4DnMpd86w4DeAC4z8YVYI+xLBOy+u50GypZzBoObZMEWfWCaoN+r6Zlnm4HuhBGJmKU47gYQUXnfi+lH8JiFwGr7aZ2bE/pKAAAAAAAA==">
-          <p class="label">Wazifni · Power BI</p>
-          <h3>Recruitment Platform Performance</h3>
-          <p>I built a five-page report that brings together job postings, employers, candidates, and applications. It tracks where candidates and employers become active and flags postings that receive no applications.</p>
-          <details>
-            <summary>What the dashboard tracks</summary>
-            <ul>
-              <li>Candidate growth and repeat applicant rate</li>
-              <li>Employer activation and publishing activity</li>
-              <li>Job posting trends and applications per opening</li>
-            </ul>
-          </details>
-        </div>
-        <figure class="project-figure dashboard">
-          <figcaption>Report structure</figcaption>
-          <div class="dashboard-layout">
-            <div class="dash-main"><span>Overview</span><strong>Platform performance</strong><p>Activity across the recruitment platform</p></div>
-            <div><strong>Candidate engagement</strong><span>Talents</span></div>
-            <div><strong>Employer activation</strong><span>Employers</span></div>
-            <div><strong>Posting activity</strong><span>Jobs</span></div>
-            <div><strong>Application trends</strong><span>Applications</span></div>
-          </div>
-        </figure>
-      </article>
-
-      <article class="project">
-        <div class="project-copy">
-          <p class="label">Paper Airplanes, Women in Tech · Excel</p>
-          <h3>Skills Demand in Syria’s IT and Data Job Market</h3>
-          <p>I analyzed 181 Syrian job postings and compared the skills requested in IT and data roles. Advanced Excel was the most frequently requested skill among the data roles, appearing in 15 postings.</p>
-          <details>
-            <summary>Methods and findings</summary>
-            <p>I coded each skill as present or absent in each posting. A regression found a weak relationship between work mode and the number of required skills. The ANOVA comparing IT and data roles returned a p-value below 0.05.</p>
-          </details>
-        </div>
-        <figure class="project-figure chart">
-          <figcaption>Most requested skills in data roles <span>Frequency in the study sample</span></figcaption>
-          <ol class="bars">
-            <li><span>Advanced Excel</span><span class="track" aria-hidden="true"><i style="--value:100%"></i></span><strong>15</strong></li>
-            <li><span>Data cleaning &amp; prep</span><span class="track" aria-hidden="true"><i style="--value:80%"></i></span><strong>12</strong></li>
-            <li><span>Data visualization</span><span class="track" aria-hidden="true"><i style="--value:66.667%"></i></span><strong>10</strong></li>
-            <li><span>Dashboard development</span><span class="track" aria-hidden="true"><i style="--value:60%"></i></span><strong>9</strong></li>
-          </ol>
-        </figure>
-      </article>
-    </section>
-
-    <div class="bio-grid section">
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About me</h2>
-        <p>I study Information Technology Engineering at Syrian Virtual University with a focus on data science. At Wazifni, I improve data quality, build operational reports, and automate recurring tasks with tools like Google Apps Script and n8n.</p>
-        <p>Based in Syria and open to relocating worldwide.</p>
-        <ul class="tools" aria-label="Tools I work with">
-          <li>Power BI</li><li>Excel</li><li>Power Query</li><li>Google Apps Script</li><li>n8n</li>
-        </ul>
-      </section>
-      <section id="training" aria-labelledby="training-title">
-        <h2 id="training-title">Training &amp; mentoring</h2>
-        <p>I teach ICDL, Excel, Word, and PowerPoint in Arabic and English. As a mentor with Paper Airplanes, I help learners strengthen their CVs, cover letters, and interview skills.</p>
-        <h3 class="credentials-title">Selected certificates &amp; training</h3>
-        <dl class="credentials">
-          <div><dt>Data &amp; BI</dt><dd>Data Analysis Using Microsoft BI Tools, Insight for Training &amp; Consulting (36 hours)</dd></div>
-          <div><dt>AI</dt><dd>AI Skills for Women, Founderz in collaboration with Microsoft</dd></div>
-          <div><dt>ICDL</dt><dd>Standard ICDL and advanced certificates in Spreadsheets, Database, Word Processing, and Presentation</dd></div>
-        </dl>
-        <a class="text-link" href="https://drive.google.com/drive/folders/1wITKwt40p5c5u4JtGlJcX8ZyaJ8yOm2j">View my certificates</a>
-      </section>
-    </div>
-  </main>
-
-  <footer id="contact" class="footer">
-    <div class="shell footer-inner">
-      <div>
-        <h2>Get in touch</h2>
-        <p>For questions about my projects, training, or collaborations.</p>
-      </div>
-      <div class="actions">
-        <a class="button secondary" href="tel:+963959263675">+963 959 263 675</a>
-        <a class="button primary" href="mailto:leenmustafa02@gmail.com">Email me</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
-        <a class="button secondary" href="https://github.com/leenmustafa02">GitHub</a>
-      </div>
-    </div>
-  </footer>
-</body>
+  </body>
 </html>
