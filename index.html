@@ -136,6 +136,29 @@ h1 {color:#855660;}
 .chart figcaption span,.footer p {color:#f0dfe7;}
 @media(max-width:38rem){.hero {background-size:auto 52%;background-position:right bottom;}.hero-copy{background:#fbf3f1;}}
 
+
+.portrait-panel {background:transparent;border:0;padding:0;text-align:center;}
+.portrait-panel img {width:min(100%,12rem);margin:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #fff9f7;box-shadow:0 6px 22px #67434d20;}
+.company-mark {width:4rem;height:auto;display:block;margin-bottom:.65rem;}
+@media(max-width:46rem){
+  .shell {width:min(calc(100% - 1.5rem),40rem);}
+  .site-header {display:grid;gap:.3rem;padding:.7rem 0;}
+  nav {display:flex;justify-content:space-between;}
+  nav a {min-height:44px;display:inline-flex;align-items:center;}
+  .hero {display:flex;flex-direction:column;gap:.8rem;padding:1.5rem 1rem;text-align:center;background-size:auto 100%;background-image:linear-gradient(#fff9f7bb,#fff9f7e5),url(banner-art.webp);}
+  .hero-copy {display:contents;}
+  .portrait-panel {order:-2;max-width:none;width:auto;}
+  .portrait-panel img {width:6rem;height:6rem;}
+  .portrait-caption {display:none;}
+  .hero h1 {order:-1;font-size:clamp(2.65rem,10vw,4rem);}
+  .hero .label,.hero .intro,.hero .actions {margin:0;}
+  .hero .actions {justify-content:center;}
+  .hero .intro {max-width:33ch;}
+  .section {padding-block:2rem;}
+  .project {padding:1rem;gap:1rem;}
+  .bars li {grid-template-columns:minmax(6rem,1fr) minmax(2rem,.7fr) 1.25rem;}
+  summary {padding-block:.4rem;}
+}
 </style>
 </head>
 <body id="top">
@@ -155,7 +178,7 @@ h1 {color:#855660;}
       <div class="hero-copy">
         <p class="label">Data Analyst &amp; Digital Skills Trainer</p>
         <h1 id="name">Leen Mustafa</h1>
-        <p class="intro">I build dashboards for recruitment operations, automate repetitive workflows, and teach practical digital skills.</p>
+        <p class="intro">I analyze how candidates and employers use Wazifni, build Power BI dashboards, and teach Excel in Arabic and English.</p>
         <div class="actions">
           <a class="button primary" href="#projects">Explore my work</a>
           <a class="button secondary" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
@@ -175,6 +198,7 @@ h1 {color:#855660;}
 
       <article class="project">
         <div class="project-copy">
+          <img class="company-mark" alt="" src="data:image/webp;base64,UklGRgQEAABXRUJQVlA4WAoAAAAQAAAAUQAAJwAAQUxQSGsCAAABoERt2/FIeoL/b9u2bdu23Z1Tbdu2bdu2O2hrbKNt478Xf06ltJtZRMQE6P8ZTSOGcVZYe9m3uHCMUuUDwJM2USLDzO6G5CjSJG040s/oZYSWaLuNF4WjwlaorQTbPtA8HBuhcWiKu9XGyqiwjs/VNRxoFI6VUDcC5Npqux5LcpmmJNMtuUzDIaVMKZluOUzDMEy30k3s5DTO8rJXErfpUIqUktJM6OqKgGpD424F7sSRmvt9DdTDvzdRnH3+ja7sO+892LnefyRRLZ/X6/XtjO05fTT7yte8uVB9k3/bxnv31iWT59TJnKHFuca42Ntht0OqAGvlh1JFYGOSLwj6KoUH+734c6H4lwCenwi6RHOgZGglP8IYYyf1JcX+ius5H8HQLlCvP3wz9ww8Tl35yJFXsMo5m/dFV7zkTaDud1gHN7/jV3Man4uH1hRgdNxmTklayMOpFpzdyb2Ux3hWSHFu8DiTVP8115JqDh+KugJ8mzjBL9w1dZqnCadGSCULYIyC1rV4z8NPnz5xUAH+jC/ttmX7g3/yKYi8fBMn3i+ck/ZEWOIfbYwLkuxPYMiXQHdt5cOAVNUe8DhD3DOwMH8Bc7bNxzfx4v/CeWlfhKmTZWO8S5K2wcuM6+FlLtW34Ld38DhFX+Dj5+dZp/OxqPx8Gy/+r1ywPUs4FSsi1Pse8HKq09YRAuoAPpecMyyw3vE8xWzsH7LPgGK6wg/x4v+BVzrIq4QzoEREKEv3yQMKKmiSrmHllLRrWBlJqjdvft3q3dvFKhrWrVs3T8f4Rbt3Tqp63Zu63S2615Gqdm9vFA3rmixC/mMOAFZQOCByAQAA8AgAnQEqUgAoAD5tMJJHJCKhoSjzPsCADYlAGS2ulmb1AbZ3nqtMW9ADwgPhjIg0QUfLni41tUafOnqfr+dVxpc1OpgaHy0M2UrgAm2udgAA/v7Mst/4mLg8em8v/v32vnP4gF0fgMxN/dJfZ4ZmGH/0MJJ2Lxz59gnTq2yYUZcx1oodVo/KWBWdUviWO9Mc/8VmIFpWXF/7VyJFuidrBudfr8q7UchSeRg5XUtq9+cd9k+/m7MQ2IpfbrZ9V2v/FBZnLxTJ5gibbqI/rASKmYtlndyL65V/u8OxzC3HVI7TuUUOf6EBRuQs8//4Cf3/sI13oi+3yftDnXa8Bp3ILmPZVttvGesX/c3PhuCDTVklTKH8Mn0SDgEtnpMzA6zZ9QzphW4DnMpd86w4DeAC4z8YVYI+xLBOy+u50GypZzBoObZMEWfWCaoN+r6Zlnm4HuhBGJmKU47gYQUXnfi+lH8JiFwGr7aZ2bE/pKAAAAAAAA==">
           <p class="label">Wazifni · Power BI</p>
           <h3>Recruitment Platform Performance</h3>
           <p>I built a five-page report that brings together job postings, employers, candidates, and applications. It tracks where candidates and employers become active and flags postings that receive no applications.</p>
@@ -203,7 +227,7 @@ h1 {color:#855660;}
         <div class="project-copy">
           <p class="label">Paper Airplanes, Women in Tech · Excel</p>
           <h3>Skills Demand in Syria’s IT and Data Job Market</h3>
-          <p>I analyzed 181 Syrian job postings and compared the skills requested in IT and data roles. An ANOVA in Excel found a statistically significant difference in the number of required skills between the two groups.</p>
+          <p>I analyzed 181 Syrian job postings and compared the skills requested in IT and data roles. Advanced Excel was the most frequently requested skill among the data roles, appearing in 15 postings.</p>
           <details>
             <summary>Methods and findings</summary>
             <p>I coded each skill as present or absent in each posting. A regression found a weak relationship between work mode and the number of required skills. The ANOVA comparing IT and data roles returned a p-value below 0.05.</p>
