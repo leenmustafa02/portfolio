@@ -1,73 +1,132 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Leen Mustafa, Data Analyst and Digital Skills Trainer. Explore selected projects in recruitment analytics and skills demand.">
-<title>Leen Mustafa | Data Analyst &amp; Digital Skills Trainer</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Leen Mustafa, Data Analyst and Digital Skills Trainer. Explore selected work in recruitment analytics and skills demand.">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>Leen Mustafa | Data Analyst &amp; Digital Skills Trainer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="wrap">
-  <a class="brand" href="#top">Leen Mustafa</a>
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#training">Training &amp; Mentoring</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-<!-- Edit the text and links in this file. Colors and layout are in style.css. -->
-<main class="wrap" id="top">
-  <section class="hero" aria-labelledby="name">
-    <div>
-      <p class="role">Data Analyst &amp; Digital Skills Trainer</p>
-      <h1 id="name">Leen Mustafa</h1>
-      <p class="intro">I turn data into clear reports, automate repetitive work, and teach practical digital skills.</p>
-      <a class="button" href="#projects">View My Work</a>
-      <a class="profile-link" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
-    </div>
-    <img src="portrait.webp" width="480" height="480" alt="Portrait of Leen Mustafa">
-  </section>
-  <section id="about">
-    <h2>About</h2>
-    <p>I’m an Information Technology Engineering student at Syrian Virtual University and a Data Operations Specialist at Wazifni. My work spans data quality, reporting, and workflow automation for a recruitment platform.</p>
-  </section>
-  <section id="projects">
-    <h2>Selected Data Projects</h2>
-    <div class="projects">
-      <article>
-        <p class="role">Work Project · Power BI</p>
-        <h3>Wazifni Platform Performance Dashboard</h3>
-        <p>I built an interactive Power BI report to track job postings, employer activity, and candidate engagement. It highlights employer activation, repeat applications, and job postings that received no applications.</p>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top"><span aria-hidden="true">LM</span> Leen Mustafa</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#training">Training</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="label">Data Analyst &amp; Digital Skills Trainer</p>
+        <h1 id="name">Leen Mustafa</h1>
+        <p class="intro">I build dashboards for recruitment operations, automate repetitive workflows, and teach practical digital skills.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait-panel">
+        <img src="portrait.webp" width="480" height="480" alt="Leen Mustafa" fetchpriority="high">
+        <div class="portrait-caption">
+          <strong>Data Operations Specialist</strong>
+          <span>Wazifni · Damascus, Syria</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="project-title">
+      <h2 id="project-title">Selected data projects</h2>
+
+      <article class="project">
+        <div class="project-copy">
+          <p class="label">Wazifni · Power BI</p>
+          <h3>Recruitment Platform Performance</h3>
+          <p>I built a five-page report that brings together job postings, employers, candidates, and applications. It tracks where candidates and employers become active and flags postings that receive no applications.</p>
+          <details>
+            <summary>What the dashboard tracks</summary>
+            <ul>
+              <li>Candidate growth and repeat applicant rate</li>
+              <li>Employer activation and publishing activity</li>
+              <li>Job posting trends and applications per opening</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="project-figure dashboard">
+          <figcaption>Report structure</figcaption>
+          <div class="dashboard-layout">
+            <div class="dash-main"><span>Overview</span><strong>Platform performance</strong><p>Activity across the recruitment platform</p></div>
+            <div><strong>Candidate engagement</strong><span>Talents</span></div>
+            <div><strong>Employer activation</strong><span>Employers</span></div>
+            <div><strong>Posting activity</strong><span>Jobs</span></div>
+            <div><strong>Application trends</strong><span>Applications</span></div>
+          </div>
+        </figure>
       </article>
-      <article>
-        <p class="role">Training Project · Excel</p>
-        <h3>Skills Demand in Syria’s IT and Data Job Market</h3>
-        <p>For Paper Airplanes’ Women in Tech program, I analyzed 181 Syrian job postings to identify the most requested skills in IT and data roles. An ANOVA in Excel showed a statistically significant difference in the number of required skills between the two groups.</p>
+
+      <article class="project">
+        <div class="project-copy">
+          <p class="label">Paper Airplanes, Women in Tech · Excel</p>
+          <h3>Skills Demand in Syria’s IT and Data Job Market</h3>
+          <p>I analyzed 181 Syrian job postings and compared the skills requested in IT and data roles. An ANOVA in Excel found a statistically significant difference in the number of required skills between the two groups.</p>
+          <details>
+            <summary>Methods and findings</summary>
+            <p>I coded each skill as present or absent in each posting. A regression found a weak relationship between work mode and the number of required skills. The ANOVA comparing IT and data roles returned a p-value below 0.05.</p>
+          </details>
+        </div>
+        <figure class="project-figure chart">
+          <figcaption>Most requested skills in data roles <span>Frequency in the study sample</span></figcaption>
+          <ol class="bars">
+            <li><span>Advanced Excel</span><span class="track" aria-hidden="true"><i style="--value:100%"></i></span><strong>15</strong></li>
+            <li><span>Data cleaning &amp; prep</span><span class="track" aria-hidden="true"><i style="--value:80%"></i></span><strong>12</strong></li>
+            <li><span>Data visualization</span><span class="track" aria-hidden="true"><i style="--value:66.667%"></i></span><strong>10</strong></li>
+            <li><span>Dashboard development</span><span class="track" aria-hidden="true"><i style="--value:60%"></i></span><strong>9</strong></li>
+          </ol>
+        </figure>
       </article>
+    </section>
+
+    <div class="bio-grid section">
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>I study Information Technology Engineering at Syrian Virtual University with a focus on data science. At Wazifni, I improve data quality, build operational reports, and automate recurring tasks with tools like Google Apps Script and n8n.</p>
+        <p>Based in Syria and open to relocating worldwide.</p>
+        <ul class="tools" aria-label="Tools I work with">
+          <li>Power BI</li><li>Excel</li><li>Power Query</li><li>Google Apps Script</li><li>n8n</li>
+        </ul>
+      </section>
+      <section id="training" aria-labelledby="training-title">
+        <h2 id="training-title">Training &amp; mentoring</h2>
+        <p>I teach ICDL, Excel, Word, and PowerPoint in Arabic and English. As a mentor with Paper Airplanes, I help learners strengthen their CVs, cover letters, and interview skills.</p>
+        <h3 class="credentials-title">Selected certificates &amp; training</h3>
+        <dl class="credentials">
+          <div><dt>Data &amp; BI</dt><dd>Data Analysis Using Microsoft BI Tools, Insight for Training &amp; Consulting (36 hours)</dd></div>
+          <div><dt>AI</dt><dd>AI Skills for Women, Founderz in collaboration with Microsoft</dd></div>
+          <div><dt>ICDL</dt><dd>Standard ICDL and advanced certificates in Spreadsheets, Database, Word Processing, and Presentation</dd></div>
+        </dl>
+        <a class="text-link" href="https://drive.google.com/drive/folders/1wITKwt40p5c5u4JtGlJcX8ZyaJ8yOm2j">View my certificates</a>
+      </section>
     </div>
-  </section>
-  <section id="training">
-    <h2>Training &amp; Mentoring</h2>
-    <p>I teach ICDL and digital skills in Arabic and English, including Excel, Word, and PowerPoint. As a mentor with Paper Airplanes, I support learners with CVs, cover letters, and interview preparation.</p>
-    <h3 class="credentials-title">Selected Certificates &amp; Training</h3>
-    <ul class="credentials">
-      <li><strong>Data &amp; BI</strong> · Data Analysis Using Microsoft BI Tools (36 hours), Insight for Training &amp; Consulting</li>
-      <li><strong>AI &amp; Innovation</strong> · AI Skills for Women, Founderz in collaboration with Microsoft</li>
-      <li><strong>ICDL</strong> · Standard ICDL and advanced certificates in Spreadsheets, Database, Word Processing, and Presentation</li>
-    </ul>
-    <a href="https://drive.google.com/drive/folders/1wITKwt40p5c5u4JtGlJcX8ZyaJ8yOm2j">View My Certificates</a>
-  </section>
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact-links">
-      <a href="mailto:leenmustafa02@gmail.com">Email me</a>
-      <a href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
-      <a href="https://github.com/leenmustafa02">GitHub</a>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <h2>Get in touch</h2>
+        <p>For questions about my projects, training, or collaborations.</p>
+      </div>
+      <div class="actions">
+        <a class="button secondary" href="tel:+963959263675">+963 959 263 675</a>
+        <a class="button primary" href="mailto:leenmustafa02@gmail.com">Email me</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn</a>
+        <a class="button secondary" href="https://github.com/leenmustafa02">GitHub</a>
+      </div>
     </div>
-  </section>
-</main>
-<footer class="wrap">Leen Mustafa</footer>
+  </footer>
 </body>
 </html>
