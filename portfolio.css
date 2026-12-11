@@ -1,4 +1,22 @@
 @font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("fonts/noto-naskh-arabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("fonts/ibm-plex-sans-arabic.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("fonts/ibm-plex-sans-arabic-semibold.woff2") format("woff2");
+  font-weight: 600 700;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "DM Sans";
   src: url("fonts/dm-sans.woff2") format("woff2");
   font-weight: 400 700;
@@ -24,6 +42,7 @@
   --wine: #794d63;
   --quiet: #665762;
   --rule: #ded0cb;
+  --blush: #eedfe7;
   --serif: "Instrument Serif", Georgia, serif;
   font-family: "DM Sans", system-ui, sans-serif;
   color: var(--ink);
@@ -51,12 +70,11 @@ img { display: block; max-width: 100%; }
 .skip:focus { transform: none; }
 .site-header, .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
 .site-header { min-height: 85px; border-bottom: 1px solid var(--rule); }
-.wordmark { display: inline-flex; gap: .7rem; align-items: center; text-decoration: none; font-weight: 600; white-space: nowrap; }
-.monogram { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #b691a3; border-radius: 50%; color: var(--plum); font: 1.3rem/1 var(--serif); }
+.wordmark { display: inline-flex; gap: .65rem; align-items: center; text-decoration: none; color: var(--plum); font: 1.85rem/1 var(--serif); white-space: nowrap; }
 .site-header nav, .footer-links { display: flex; align-items: center; gap: clamp(.85rem, 3vw, 2.25rem); }
 .site-header nav a, .footer-links a { text-decoration: none; font-size: .9rem; color: var(--quiet); font-weight: 600; white-space: nowrap; }
 .site-header nav a:hover, .footer-links a:hover, .site-header nav [aria-current] { color: var(--plum); text-decoration: underline; text-underline-offset: .3em; }
-.site-header nav a:last-child { padding: .45rem .95rem; border: 1px solid #c9aeb9; border-radius: 2px; }
+.site-header nav:not(.languages) a:last-child { padding: .45rem .95rem; border: 1px solid #c9aeb9; border-radius: 2px; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(270px, 350px); align-items: center; gap: clamp(2.4rem, 6vw, 6rem); padding-block: clamp(3rem, 7vw, 6.1rem); }
 .hero h1 { margin-block: .8rem 1.4rem; }
@@ -101,19 +119,18 @@ img { display: block; max-width: 100%; }
 .report-overview span, .report-grid span { color: #f2c8dc; font-size: .72rem; font-variant-numeric: tabular-nums; }
 .report-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .report-grid li { display: flex; align-items: baseline; gap: .4rem; padding: .45rem .55rem; border: 1px solid #78566b; font-size: .76rem; }
-.skills-visual { background: #eee2e8; color: var(--plum); }
+.skills-visual { background: var(--blush); color: var(--plum); }
 .skills-visual figcaption strong, .skills-visual figcaption span { display: block; }
 .skills-visual figcaption span { font-size: .77rem; color: var(--quiet); }
 .bars { list-style: none; display: grid; gap: .55rem; margin: 0; padding: 0; }
 .bars li { display: grid; grid-template-columns: minmax(8.5rem, 1.2fr) minmax(2rem, 1fr) 1.6rem; align-items: center; gap: .55rem; font-size: .78rem; }
 .track { display: block; background: #dac6d2; }
-.track i { display: block; width: var(--value); height: 7px; background: #80526b; }
-.bars strong { text-align: right; font-variant-numeric: tabular-nums; }
+.track i { display: block; width: var(--value); height: 7px; background: var(--wine); }
+.bars strong { text-align: end; font-variant-numeric: tabular-nums; }
 
-.about { display: grid; grid-template-columns: 1fr 1.5fr; gap: 1.2rem 3rem; padding: clamp(1.5rem, 5vw, 3.8rem); background: #efe3e6; margin-bottom: 4.5rem; }
+.about { display: grid; grid-template-columns: 1fr 1.5fr; gap: 1.2rem 3rem; padding: clamp(1.5rem, 5vw, 3.8rem); background: var(--blush); margin-bottom: 4.5rem; }
 .about p { color: var(--quiet); max-width: 38rem; margin-bottom: .85rem; }
 .site-footer { padding-block: 1.35rem; border-top: 1px solid var(--rule); }
-.site-footer .monogram { width: 34px; height: 34px; font-size: 1.1rem; }
 
 .page-heading { padding-block: clamp(3rem, 7vw, 5.5rem) 2.7rem; }
 .page-heading .intro, .contact .intro { margin-top: .8rem; }
@@ -123,7 +140,7 @@ img { display: block; max-width: 100%; }
 .case h2 { font-size: clamp(2.55rem, 4.7vw, 4.15rem); margin-block: .55rem 1rem; }
 .case-detail { grid-column: 1 / -1; padding: 1.2rem 1.4rem; background: #f2e8ec; }
 .case-detail h3 { color: var(--plum); margin-bottom: .5rem; }
-.case-detail ul { margin: 0; padding-left: 1.2em; }
+.case-detail ul { margin: 0; padding-inline-start: 1.2em; }
 .case-detail p { max-width: 60rem; }
 .resume-section { display: grid; grid-template-columns: minmax(190px, 1fr) minmax(0, 2.2fr); gap: 1rem 2.4rem; padding-block: 1.9rem; border-top: 1px solid var(--rule); }
 .resume-section h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
@@ -163,4 +180,32 @@ img { display: block; max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+.brand-mark { flex: 0 0 auto; width: 44px; height: 44px; }
+.site-footer .brand-mark { width: 34px; height: 34px; }
+.site-header .languages { gap: .7rem; padding-inline-start: .9rem; border-inline-start: 1px solid var(--rule); }
+.site-header .languages a { font-size: .79rem; }
+.languages [lang="ar"] { font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif; }
+[lang="ar"] {
+  --serif: "Noto Naskh Arabic", Georgia, serif;
+  font-family: "IBM Plex Sans Arabic", "DM Sans", Tahoma, sans-serif;
+  line-height: 1.8;
+}
+[lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3 { letter-spacing: 0; line-height: 1.22; }
+[lang="ar"] em { font-style: normal; }
+[lang="ar"] .eyebrow { letter-spacing: 0; font-size: .86rem; }
+.contact-list a > span { min-width: 0; }
+.contact-list .external-arrow { flex: 0 0 auto; }
+@media (max-width: 940px) {
+  .site-header { padding-block: .9rem; flex-wrap: wrap; }
+  .site-header .languages { order: 0; padding-inline-start: 0; border: 0; }
+  .site-header nav:not(.languages) { order: 1; width: 100%; }
+}
+@media (max-width: 390px) {
+  .site-header { column-gap: .5rem; }
+  .site-header .wordmark { font-size: 1.5rem; gap: .45rem; }
+  .site-header .brand-mark { width: 35px; height: 35px; }
+  .site-header .languages { gap: .5rem; }
+  .site-header .languages a { font-size: .72rem; }
 }
