@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="لين مصطفى، محللة بيانات وأعمال ومدرّبة مهارات رقمية. تعرّفي على مشاريعي في تحليل التوظيف وPower BI والمهارات المطلوبة في سوريا.">
-  <meta name="theme-color" content="#faf6ef">
+  <script src="../appearance.js"></script><meta name="theme-color" content="#faf6ef">
   <meta property="og:type" content="website">
   <meta property="og:title" content="لين مصطفى — محللة بيانات ومحللة أعمال">
   <meta property="og:description" content="لين مصطفى، محللة بيانات وأعمال ومدرّبة مهارات رقمية. تعرّفي على مشاريعي في تحليل التوظيف وPower BI والمهارات المطلوبة في سوريا.">
   <title>لين مصطفى — محللة بيانات ومحللة أعمال</title>
   <link rel="icon" href="../favicon.png" type="image/png">
   <link rel="stylesheet" href="../portfolio.css">
-</head>
+<link rel="preload" as="font" type="font/woff" href="../fonts/amiri-bold.woff" crossorigin="anonymous"></head>
 <body id="top">
   <a class="skip" href="#main">انتقلي إلى المحتوى</a>
   <header class="site-header shell">
-    <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="44" height="44" class="brand-mark"><span>لين مصطفى</span></a>
-    <nav aria-label="التنقّل الرئيسي"><a href="index.html" aria-current="page">الرئيسية</a><a href="projects.html">الأعمال</a><a href="resume.html">السيرة الذاتية</a><a href="contact.html">التواصل</a></nav>
-  <nav class="languages" aria-label="اللغة"><a href="../" lang="en" hreflang="en">English</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="page">العربية</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav></header>
+    <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="40" height="40" class="brand-mark"><span>لين مصطفى</span></a>
+    <nav aria-label="التنقّل الرئيسي" class="primary-nav"><a href="index.html" aria-current="page">الرئيسية</a><a href="projects.html">الأعمال</a><a href="#learning">التعلّم</a><a href="resume.html">السيرة الذاتية</a><a href="contact.html">التواصل</a></nav>
+  <div class="toolbar"><details class="language-menu"><summary aria-label="اختاري اللغة · العربية"><span class="globe" aria-hidden="true"></span><span class="locale-code" aria-hidden="true">عربي</span><span class="chevron" aria-hidden="true"></span></summary><nav class="languages" aria-label="اللغة"><a href="../" lang="en" hreflang="en">English</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="page">العربية<span aria-hidden="true">✓</span></a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav></details><button class="theme-toggle" type="button" aria-label="الوضع الداكن" aria-pressed="false" hidden=""><span class="theme-icon" aria-hidden="true"></span></button></div></header>
   <main id="main">
 
     <section class="hero shell" aria-labelledby="name">
       <div class="hero-copy">
         <p class="eyebrow hero-label">محللة بيانات · محللة أعمال · مدرّبة مهارات رقمية</p>
-        <h1 id="name">لين <em>مصطفى</em></h1>
+        <h1 id="name">لين <em class="surname">مصطفى</em></h1>
         <p class="intro">أحلّل كيف يستخدم المرشّحون وأصحاب العمل منصة Wazifni، وأبني لوحات معلومات في Power BI، وأحوّل نتائج التحليل التشغيلي إلى متطلبات للمنتج. وأدرّس Excel بالعربية والإنجليزية.</p>
         <div class="actions">
           <a class="button primary" href="#work">تصفّحي أعمالي <span aria-hidden="true">↓</span></a>
@@ -34,16 +34,14 @@
         <div class="portrait-image"><img src="../portrait.webp" width="480" height="480" alt="لين مصطفى" fetchpriority="high"></div>
         <figcaption>
           <span><strong>أخصائية عمليات البيانات</strong><span>Wazifni · دمشق، سوريا</span></span>
-          <span class="figure-mark" aria-hidden="true">✦</span>
-        </figcaption>
+          </figcaption>
       </figure>
     </section>
     <section id="work" class="shell work-section" aria-labelledby="work-title">
       <div class="section-heading">
-        <h2 id="work-title">مشاريع <em>مختارة</em></h2>
-        <a class="text-link" href="projects.html">تفاصيل المشاريع <span aria-hidden="true">←</span></a>
+        <h2 id="work-title">مشاريع مختارة</h2><a class="text-link" href="projects.html">تفاصيل المشاريع <span aria-hidden="true">←</span></a>
       </div>
-      <div class="work-grid">
+      <div class="work-list">
         <article class="work-card">
       <figure class="project-visual report-visual">
         <figcaption>بنية التقرير من خمس صفحات</figcaption>
@@ -81,7 +79,7 @@
     </article>
       </div>
     </section>
-    <section class="shell about" aria-labelledby="about-title">
+    <section class="shell learning" id="learning" aria-labelledby="learning-title"><div class="learning-intro"><p class="eyebrow">الدراسة والشهادات</p><h2 id="learning-title">أتعلّم باستمرار.</h2><p>أحبّ الدراسة والبناء على ما أتعلّمه. التعلّم المستمر وتطوير الذات جزء من طريقة عملي، من استكشاف أداة جديدة إلى تطبيقها في مشروع.</p></div><div class="learning-grid"><div class="learning-card"><p class="eyebrow">الجامعة الافتراضية السورية</p><h3>هندسة تقانة المعلومات</h3><p>2023 – حتى الآن · التركيز على علم البيانات</p><a class="text-link" href="resume.html#education">اقرئي سيرتي الذاتية<span aria-hidden="true">←</span></a></div><div class="learning-card"><h3>شهادات ودورات مختارة</h3><ul><li>تحليل البيانات بأدوات Microsoft BI · Insight للتدريب والاستشارات، 36 ساعة</li><li>مهارات الذكاء الاصطناعي للنساء · Founderz بالتعاون مع Microsoft</li><li>شهادات ICDL القياسية والمتقدّمة</li></ul><a class="text-link" href="https://drive.google.com/drive/folders/1wITKwt40p5c5u4JtGlJcX8ZyaJ8yOm2j">عرض الشهادات<span class="external-arrow" aria-hidden="true"></span></a></div></div></section><section class="shell about" aria-labelledby="about-title">
       <h2 id="about-title">نبذة <em>عنّي</em></h2>
       <div>
         <p>أدرس هندسة تقانة المعلومات في الجامعة الافتراضية السورية. يجمع عملي بين تحليل بيانات التوظيف وتحليل الأعمال وأتمتة سير العمل والتدريب على المهارات الرقمية.</p>
@@ -90,9 +88,9 @@
       </div>
     </section>
 
-  </main>
+  <section class="shell contact-strip" aria-labelledby="contact-cta"><h2 id="contact-cta">خلّينا نشتغل سوا.</h2><a class="button primary" href="contact.html">تواصلي معي<span aria-hidden="true">←</span></a></section></main>
   <footer class="shell site-footer">
-    <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="44" height="44" class="brand-mark"><span>لين مصطفى</span></a>
+    <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="40" height="40" class="brand-mark"><span>لين مصطفى</span></a>
     <div class="footer-links">
       <a href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
       <a href="https://github.com/leenmustafa02">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
