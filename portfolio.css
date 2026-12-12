@@ -395,3 +395,35 @@ img { display: block; max-width: 100%; }
   .metric-icon { grid-column: 3; grid-row: 1; }
   .quick-contact .button { padding-inline: .75rem; }
 }
+
+.hero .cv-download { border-color: transparent; padding-inline: .5rem; }
+.hero .cv-download:hover { background: transparent; text-decoration: underline; text-underline-offset: .22em; }
+.resume-actions { margin-top: 0; }
+.project-jump .button { border-radius: .55rem; }
+.work-context { margin-bottom: clamp(2.6rem, 6vw, 4.7rem); }
+.work-context h2 { font-size: clamp(2.8rem, 5vw, 4.4rem); margin-bottom: 1.15rem; }
+.context-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.context-card { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; background: var(--surface); border: 1px solid var(--rule); border-radius: .85rem; padding: clamp(1.05rem, 2.45vw, 1.8rem); }
+.context-card h3 { font-size: clamp(1.8rem, 3.2vw, 2.8rem); text-wrap: initial; }
+.context-card p, .context-card li, .freelance-inquiry { color: var(--quiet); }
+.context-card ul { margin: 0; padding-inline-start: 1.1rem; }
+.context-card .text-link { margin-top: auto; }
+.freelance-card { background: var(--soft); }
+.service-timing { font-size: .88rem; }
+.freelance-inquiry { margin-top: 1rem; max-width: 34rem; }
+
+.resume-entry-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .42rem 1rem; }
+.resume-entry-heading .org-logo { min-height: 31px; padding: 5px 8px; }
+.resume-entry-heading .org-logo img { max-width: 96px; max-height: 30px; }
+.resume-mentor { display: grid; gap: .65rem; }
+.credential-marks { display: flex; flex-wrap: wrap; gap: .42rem; margin-block: .4rem .1rem; }
+.credential-logo { display: grid; place-items: center; padding: .3rem .55rem; height: 34px; background: #fff; border: 1px solid #e8dee3; border-radius: .38rem; }
+.credential-icdl { background: var(--plum); border-color: #967889; }
+.credential-logo img { width: auto; height: auto; max-width: 105px; max-height: 21px; }
+.resume-tools li { display: flex; align-items: center; gap: .42rem; }
+.resume-tools img { object-fit: contain; flex: 0 0 24px; background: white; border-radius: .3rem; padding: 2px; }
+
+@media (max-width: 760px) {
+  .context-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.training-tools { margin-block: .6rem; }

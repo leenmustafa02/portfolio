@@ -13,3 +13,14 @@ Organization logo sources:
 - Wazifni: https://s3.wazifni.com/uploads/0000/15/2026/01/12/wazifni-size-1250-1250-10.png
 - Paper Airplanes: https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/37438/171457_284872.png
 - Syrian Virtual University: https://svuonline.org/sites/all/themes/atsvu/css/images/logo.png
+- Insight for Training & Consulting: https://forsa-sy.com/en/companies/insight-for-training-consulting-01942ba3-dbcb-7111-b938-f808f1fe5a6f
+- Founderz: https://founderz.com/wp-content/themes/founderz-theme/assets/images/2025/logo-ai-business-school.svg
+- ICDL: https://icdl.org/wp-content/themes/transpose_icdl/dist/images/icdl-logo_4e27340b.svg
+- Microsoft: https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png
+
+Tool icon sources:
+
+- Power BI and Power Query: https://github.com/microsoft/PowerBI-Icons
+- Excel, Word, and PowerPoint: https://www.microsoft.com/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/
+- Google Apps Script: https://www.gstatic.com/images/branding/product/2x/apps_script_48dp.png
+- n8n: https://github.com/n8n-io/n8n/blob/master/assets/n8n-logo.png
