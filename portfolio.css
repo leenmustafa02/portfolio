@@ -199,10 +199,10 @@ img { display: block; max-width: 100%; }
 .project-visual { display: grid; align-content: center; gap: .82rem; min-height: 280px; padding: clamp(1rem, 3.4vw, 2.6rem); }
 .report-visual { background: #402b39; color: #fff8f0; }
 .report-visual figcaption { color: #edd5e0; font-size: .85rem; }
-.report-overview { display: flex; align-items: baseline; gap: .68rem; padding: .72rem .8rem; border: 1px solid #a47791; background: #654357; border-radius: .4rem; }
-.report-overview span, .report-grid span { color: #f5d0e2; font-size: .75rem; font-variant-numeric: tabular-nums; }
-.report-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin: 0; padding: 0; list-style: none; }
-.report-grid li { display: flex; align-items: baseline; gap: .4rem; padding: .48rem .6rem; border: 1px solid #98708a; border-radius: .35rem; font-size: .82rem; }
+.report-visual img { width: 100%; height: auto; border-radius: .55rem; }
+.project-story { display: grid; gap: .75rem; margin: .25rem 0; }
+.project-story dt { color: var(--ink); font-weight: 700; }
+.project-story dd { margin: .12rem 0 0; color: var(--quiet); }
 .skills-visual { background: var(--soft); color: var(--ink); }
 .skills-visual figcaption strong, .skills-visual figcaption span { display: block; }
 .skills-visual figcaption span { font-size: .8rem; color: var(--quiet); }
@@ -237,6 +237,13 @@ img { display: block; max-width: 100%; }
 .case-detail h3 { color: var(--ink); margin-bottom: .5rem; }
 .case-detail ul { margin: 0; padding-inline-start: 1.2em; }
 .case-detail p { max-width: 60rem; }
+.case-brief .case-intro { grid-column: 1 / -1; max-width: 56rem; }
+.case-brief .case-intro p + p { margin-top: .75rem; }
+.source-chart { margin-top: .85rem; }
+.source-chart summary { color: var(--accent); font-weight: 700; }
+.source-chart img { width: min(100%, 50rem); height: auto; border-radius: .5rem; margin-top: .8rem; }
+.sample-exercise ol { margin: .5rem 0 0; padding-inline-start: 1.25em; }
+
 .resume-section { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(0, 2.1fr); gap: 1rem 2.35rem; padding-block: 1.85rem; border-top: 1px solid var(--rule); }
 .resume-section h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
 .resume-content { display: grid; gap: 1.35rem; }
@@ -394,8 +401,6 @@ img { display: block; max-width: 100%; }
   .quick-contact .button { padding-inline: .75rem; }
 }
 
-.hero .cv-download { border-color: transparent; padding-inline: .5rem; }
-.hero .cv-download:hover { background: transparent; text-decoration: underline; text-underline-offset: .22em; }
 .resume-actions { margin-top: 0; }
 .project-jump .button { border-radius: .55rem; }
 .freelance-section {
