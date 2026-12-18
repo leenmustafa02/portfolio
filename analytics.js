@@ -1,8 +1,11 @@
 (() => {
   const websiteId = "566505a2-0db4-4dc0-9f96-84a6f3442990";
-  const productionHost = "leenmustafa.netlify.app";
+  const { hostname, pathname } = window.location;
+  const onNetlify = hostname === "leenmustafa.netlify.app";
+  const onGitHubPages = hostname === "leenmustafa02.github.io"
+    && (pathname === "/portfolio" || pathname.startsWith("/portfolio/"));
 
-  if (!websiteId || window.location.hostname !== productionHost) return;
+  if (!websiteId || (!onNetlify && !onGitHubPages)) return;
 
   // Keep campaign attribution and strip other URL parameters and fragments.
   window.filterPortfolioAnalytics = (_type, payload) => {
