@@ -24,9 +24,11 @@
   };
 
   const tracker = document.createElement("script");
-  tracker.src = "https://cloud.umami.is/script.js";
+  const analyticsHost = "https://leenmustafa.netlify.app/analytics";
+  tracker.src = `${analyticsHost}/script.js`;
   tracker.async = true;
   tracker.dataset.websiteId = websiteId;
+  tracker.dataset.hostUrl = analyticsHost;
   tracker.dataset.doNotTrack = "true";
   tracker.dataset.excludeHash = "true";
   tracker.dataset.beforeSend = "filterPortfolioAnalytics";
