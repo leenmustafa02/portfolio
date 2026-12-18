@@ -24,19 +24,28 @@
       <h1>Projets d’analyse de données</h1>
       <p class="intro">Rapports sur le recrutement, étude des compétences recherchées et comparaison de la demande d’emploi avec l’expérience déclarée par les candidats.</p>
       <div class="actions project-jump">
-        <a href="#recruitment" class="button outline">Tableau de bord du recrutement <span aria-hidden="true"> ↓</span>
+        <a href="#recruitment" class="button outline">
+          <bdi dir="ltr">01</bdi> Tableau de bord du recrutement <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#skills-demand" class="button outline">Étude des compétences recherchées <span aria-hidden="true"> ↓</span>
+        <a href="#skills-demand" class="button outline">
+          <bdi dir="ltr">02</bdi> Étude des compétences recherchées <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#ba2" class="button outline">Étude de cas BA2 <span aria-hidden="true">↓</span>
+        <a href="#ba2" class="button outline">
+          <bdi dir="ltr">03</bdi> Étude de cas BA2 <span aria-hidden="true">↓</span>
         </a>
       </div>
     </header>
     <div class="shell case-list">
       <article class="case" id="recruitment" aria-labelledby="recruitment-title">
-        <div class="case-intro">
-          <p class="eyebrow">Power BI · Analyse du recrutement</p>
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">01</bdi> · Wazifni · Power BI</p>
           <h2 id="recruitment-title">Performance de la plateforme de recrutement</h2>
+        </header>
+        <figure class="project-visual report-visual">
+          <img src="../project-images/recruitment-synthetic-preview.webp" width="1080" height="655" alt="Aperçu illustratif avec des données synthétiques montrant des exemples d’offres publiées sans candidature." loading="lazy" decoding="async">
+          <figcaption lang="en" dir="ltr">Illustrative preview · Synthetic data</figcaption>
+        </figure>
+        <div class="case-intro">
           <dl class="project-story">
             <div>
               <dt>Question</dt>
@@ -55,68 +64,127 @@
             <img alt="" src="../organizations/wazifni.webp" width="720" height="149" loading="lazy" decoding="async">
           </a>
         </div>
-        <figure class="project-visual report-visual">
-          <img src="../project-images/recruitment-synthetic-preview.webp" width="1080" height="655" alt="Aperçu illustratif avec des données synthétiques montrant des exemples d’offres publiées sans candidature." loading="lazy" decoding="async">
-          <figcaption lang="en" dir="ltr">Illustrative preview · Synthetic data</figcaption>
-        </figure>
       </article>
       <article class="case" id="skills-demand" aria-labelledby="skills-title">
-        <div class="case-intro">
-          <p class="eyebrow">Excel · Étude du marché de l’emploi</p>
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">02</bdi> · BA1 · Excel · Étude du marché de l’emploi</p>
           <h2 id="skills-title">Compétences recherchées dans les métiers de l’informatique et des données en Syrie</h2>
-          <p>J’ai analysé 181 offres d’emploi en Syrie pour comparer les compétences requises dans l’informatique et les métiers de la donnée. Excel avancé était la compétence la plus citée dans les offres liées aux données, avec 15 occurrences.</p>
+        </header>
+        <figure class="project-visual research-figure research-lead">
+          <a class="research-image" href="../project-images/skills-research-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées dans les métiers de la donnée">
+            <img src="../project-images/skills-research-chart.webp" width="1196" height="694" alt="Graphique des compétences citées dans les offres liées aux données. Excel avancé arrive en tête avec 15 offres, suivi du nettoyage des données avec 12 et de la visualisation avec 10." loading="lazy" decoding="async">
+            <span class="research-zoom" aria-hidden="true">
+              <span class="external-arrow"></span>
+            </span>
+          </a>
+          <figcaption>
+            <strong>Compétences les plus recherchées dans les métiers de la donnée</strong>
+            <p>Excel avancé figurait dans 15 offres, suivi du nettoyage et de la préparation des données dans 12 offres.</p>
+          </figcaption>
+        </figure>
+        <div class="case-intro">
+          <p>J’ai analysé 181 offres d’emploi en Syrie pour identifier les compétences recherchées et comparer les exigences des postes informatiques et data.</p>
           <a href="https://www.paper-airplanes.org/" class="org-logo org-paper-airplanes" aria-label="Paper Airplanes">
             <img alt="" src="../organizations/paper-airplanes.webp" width="720" height="214" loading="lazy" decoding="async">
           </a>
+          <section class="case-detail">
+            <h3>Méthode et résultats</h3>
+            <p>J’ai codé chaque compétence comme présente ou absente dans chaque offre. Une régression a révélé une faible relation entre le mode de travail et le nombre de compétences demandées. L’analyse de variance (ANOVA) comparant les deux catégories de postes a donné une valeur p inférieure à 0,05.</p>
+          </section>
         </div>
-        <figure class="project-visual skills-visual">
-          <figcaption>
-            <strong>Compétences les plus recherchées dans les métiers de la donnée</strong>
-            <span>Nombre d’offres dans l’échantillon</span>
-          </figcaption>
-          <ol class="bars">
-            <li>
-              <span>Excel avancé</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:100.00%"></i>
-              </span>
-              <strong>15</strong>
-            </li>
-            <li>
-              <span>Nettoyage et préparation des données</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:80.00%"></i>
-              </span>
-              <strong>12</strong>
-            </li>
-            <li>
-              <span>Visualisation des données</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:66.67%"></i>
-              </span>
-              <strong>10</strong>
-            </li>
-            <li>
-              <span>Création de tableaux de bord</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:60.00%"></i>
-              </span>
-              <strong>9</strong>
-            </li>
-          </ol>
-        </figure>
-        <section class="case-detail">
-          <h3>Méthode et résultats</h3>
-          <p>J’ai codé chaque compétence comme présente ou absente dans chaque offre. Une régression a révélé une faible relation entre le mode de travail et le nombre de compétences demandées. L’analyse de variance (ANOVA) comparant les deux catégories de postes a donné une valeur p inférieure à 0,05.</p>
-          <details class="source-chart">
-            <summary>Voir le graphique original de l’étude</summary>
-            <img src="../project-images/skills-research-chart.webp" width="1196" height="694" alt="Graphique des compétences citées dans les offres liées aux données. Excel avancé arrive en tête avec 15 offres, suivi du nettoyage des données avec 12 et de la visualisation avec 10." loading="lazy" decoding="async">
-          </details>
+        <section class="research-gallery" aria-labelledby="research-visuals">
+          <h3 id="research-visuals">Graphiques de l’étude</h3>
+          <div class="research-grid">
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-method.webp" aria-label="Ouvrir l’image en taille réelle · Codage des offres">
+                <img src="../project-images/skills-method.webp" width="1077" height="606" alt="Schéma des trois catégories utilisées pour coder le contenu des offres." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Codage des offres</strong>
+                <p>J’ai distingué les tâches du poste des compétences relationnelles et techniques avant de compter les mentions de chaque compétence.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-role-mix.webp" aria-label="Ouvrir l’image en taille réelle · Postes informatiques et data dans l’échantillon">
+                <img src="../project-images/skills-role-mix.webp" width="587" height="663" alt="Diagramme circulaire comparant les parts des offres informatiques et data." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Postes informatiques et data dans l’échantillon</strong>
+                <p>Les offres étudiées concernaient majoritairement l’informatique.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-it-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées en informatique">
+                <img src="../project-images/skills-it-chart.webp" width="1159" height="691" alt="Graphique en barres comparant la fréquence des compétences informatiques." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Compétences les plus recherchées en informatique</strong>
+                <p>L’administration système, le support informatique et le dépannage, ainsi que la gestion des bases de données figuraient parmi les compétences les plus citées.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-work-mode.webp" aria-label="Ouvrir l’image en taille réelle · Modes de travail dans l’échantillon">
+                <img src="../project-images/skills-work-mode.webp" width="1346" height="494" alt="Graphiques des parts des offres par mode de travail." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Modes de travail dans l’échantillon</strong>
+                <p>Le présentiel était le plus fréquent, suivi du travail à distance puis du mode hybride.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-regression.webp" aria-label="Ouvrir l’image en taille réelle · Mode de travail et nombre de compétences">
+                <img src="../project-images/skills-regression.webp" width="820" height="528" alt="Graphique de régression avec une droite presque horizontale." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Mode de travail et nombre de compétences</strong>
+                <p>La droite de régression indique une faible relation dans cet échantillon.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="../project-images/skills-anova.webp" aria-label="Ouvrir l’image en taille réelle · Nombre de compétences par type de poste">
+                <img src="../project-images/skills-anova.webp" width="1180" height="565" alt="Tableau ANOVA comparant les deux groupes." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Nombre de compétences par type de poste</strong>
+                <p>Dans le sous-échantillon du test, l’ANOVA a révélé une différence entre le nombre moyen de compétences des postes informatiques et data.</p>
+              </figcaption>
+            </figure>
+          </div>
         </section>
       </article>
-      <article id="ba2" class="case case-brief" aria-labelledby="ba2-title">
-        <div class="case-intro">
+      <article id="ba2" class="case" aria-labelledby="ba2-title">
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">03</bdi> · Analyse exploratoire</p>
           <h2 id="ba2-title">BA2 — Demande d’emploi et expérience des candidats</h2>
+        </header>
+        <figure class="project-visual comparison-visual">
+          <figcaption>Comment j’ai comparé les deux sources</figcaption>
+          <ul class="comparison-inputs">
+            <li>Demande dans les offres d’emploi</li>
+            <li>Expérience déclarée par les candidats</li>
+          </ul>
+          <span class="comparison-arrow" aria-hidden="true">↓</span>
+          <p class="comparison-result">Comparaison par catégorie de poste</p>
+        </figure>
+        <div class="case-intro">
           <p>J’ai comparé la demande dans les offres d’emploi avec l’expérience déclarée par les candidats, par catégorie de poste.</p>
           <p>La comparaison aide à repérer les catégories à examiner de plus près. Pour établir une pénurie de main-d’œuvre, d’autres éléments seraient nécessaires.</p>
         </div>

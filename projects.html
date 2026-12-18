@@ -24,19 +24,28 @@
       <h1>Data projects</h1>
       <p class="intro">Recruitment reporting, research on in-demand skills, and a comparison of demand in job postings with candidates’ recorded experience.</p>
       <div class="actions project-jump">
-        <a href="#recruitment" class="button outline">Recruitment dashboard <span aria-hidden="true"> ↓</span>
+        <a href="#recruitment" class="button outline">
+          <bdi dir="ltr">01</bdi> Recruitment dashboard <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#skills-demand" class="button outline">Skills demand study <span aria-hidden="true"> ↓</span>
+        <a href="#skills-demand" class="button outline">
+          <bdi dir="ltr">02</bdi> Skills demand study <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#ba2" class="button outline">BA2 case study <span aria-hidden="true">↓</span>
+        <a href="#ba2" class="button outline">
+          <bdi dir="ltr">03</bdi> BA2 case study <span aria-hidden="true">↓</span>
         </a>
       </div>
     </header>
     <div class="shell case-list">
       <article class="case" id="recruitment" aria-labelledby="recruitment-title">
-        <div class="case-intro">
-          <p class="eyebrow">Power BI · Recruitment analytics</p>
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">01</bdi> · Wazifni · Power BI</p>
           <h2 id="recruitment-title">Recruitment Platform Performance</h2>
+        </header>
+        <figure class="project-visual report-visual">
+          <img src="project-images/recruitment-synthetic-preview.webp" width="1080" height="655" alt="Illustrative preview with synthetic data showing example published job posts with zero applications." loading="lazy" decoding="async">
+          <figcaption lang="en" dir="ltr">Illustrative preview · Synthetic data</figcaption>
+        </figure>
+        <div class="case-intro">
           <dl class="project-story">
             <div>
               <dt>Question</dt>
@@ -55,68 +64,127 @@
             <img alt="" src="organizations/wazifni.webp" width="720" height="149" loading="lazy" decoding="async">
           </a>
         </div>
-        <figure class="project-visual report-visual">
-          <img src="project-images/recruitment-synthetic-preview.webp" width="1080" height="655" alt="Illustrative preview with synthetic data showing example published job posts with zero applications." loading="lazy" decoding="async">
-          <figcaption lang="en" dir="ltr">Illustrative preview · Synthetic data</figcaption>
-        </figure>
       </article>
       <article class="case" id="skills-demand" aria-labelledby="skills-title">
-        <div class="case-intro">
-          <p class="eyebrow">Excel · Job market research</p>
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">02</bdi> · BA1 · Excel · Job market research</p>
           <h2 id="skills-title">Skills Demand in Syria’s IT and Data Job Market</h2>
-          <p>I analyzed 181 Syrian job postings and compared the skills requested in IT and data roles. Advanced Excel was the most frequently requested skill among the data roles, appearing in 15 postings.</p>
+        </header>
+        <figure class="project-visual research-figure research-lead">
+          <a class="research-image" href="project-images/skills-research-chart.webp" aria-label="Open full-size image · Most requested skills in data roles">
+            <img src="project-images/skills-research-chart.webp" width="1196" height="694" alt="Research chart of skill counts in data-role job postings. Advanced Excel leads at 15, followed by data cleaning and preparation at 12 and visualization tools at 10." loading="lazy" decoding="async">
+            <span class="research-zoom" aria-hidden="true">
+              <span class="external-arrow"></span>
+            </span>
+          </a>
+          <figcaption>
+            <strong>Most requested skills in data roles</strong>
+            <p>Advanced Excel appeared in 15 postings, followed by data cleaning and preparation in 12.</p>
+          </figcaption>
+        </figure>
+        <div class="case-intro">
+          <p>I analyzed 181 Syrian job postings to find out which skills employers asked for and how those requirements differed between IT and data roles.</p>
           <a href="https://www.paper-airplanes.org/" class="org-logo org-paper-airplanes" aria-label="Paper Airplanes">
             <img alt="" src="organizations/paper-airplanes.webp" width="720" height="214" loading="lazy" decoding="async">
           </a>
+          <section class="case-detail">
+            <h3>Methods and findings</h3>
+            <p>I coded each skill as present or absent in each posting. A regression found a weak relationship between work mode and the number of required skills. The ANOVA comparing IT and data roles returned a p-value below 0.05.</p>
+          </section>
         </div>
-        <figure class="project-visual skills-visual">
-          <figcaption>
-            <strong>Most requested skills in data roles</strong>
-            <span>Postings in the study sample</span>
-          </figcaption>
-          <ol class="bars">
-            <li>
-              <span>Advanced Excel</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:100.00%"></i>
-              </span>
-              <strong>15</strong>
-            </li>
-            <li>
-              <span>Data cleaning &amp; prep</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:80.00%"></i>
-              </span>
-              <strong>12</strong>
-            </li>
-            <li>
-              <span>Data visualization</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:66.67%"></i>
-              </span>
-              <strong>10</strong>
-            </li>
-            <li>
-              <span>Dashboard development</span>
-              <span class="track" aria-hidden="true">
-                <i style="--value:60.00%"></i>
-              </span>
-              <strong>9</strong>
-            </li>
-          </ol>
-        </figure>
-        <section class="case-detail">
-          <h3>Methods and findings</h3>
-          <p>I coded each skill as present or absent in each posting. A regression found a weak relationship between work mode and the number of required skills. The ANOVA comparing IT and data roles returned a p-value below 0.05.</p>
-          <details class="source-chart">
-            <summary>View the original research chart</summary>
-            <img src="project-images/skills-research-chart.webp" width="1196" height="694" alt="Research chart of skill counts in data-role job postings. Advanced Excel leads at 15, followed by data cleaning and preparation at 12 and visualization tools at 10." loading="lazy" decoding="async">
-          </details>
+        <section class="research-gallery" aria-labelledby="research-visuals">
+          <h3 id="research-visuals">Research visuals</h3>
+          <div class="research-grid">
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-method.webp" aria-label="Open full-size image · Coding the postings">
+                <img src="project-images/skills-method.webp" width="1077" height="606" alt="Diagram showing three groups used to classify the contents of job postings." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Coding the postings</strong>
+                <p>I separated job tasks from soft and technical skills before counting how often each skill appeared.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-role-mix.webp" aria-label="Open full-size image · IT and data roles in the sample">
+                <img src="project-images/skills-role-mix.webp" width="587" height="663" alt="Pie chart comparing the share of IT and data postings." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>IT and data roles in the sample</strong>
+                <p>Most of the postings in the study were for IT roles.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-it-chart.webp" aria-label="Open full-size image · Most requested skills in IT roles">
+                <img src="project-images/skills-it-chart.webp" width="1159" height="691" alt="Bar chart comparing how often each IT skill appeared." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Most requested skills in IT roles</strong>
+                <p>System administration, IT support and troubleshooting, and database management were among the most frequently listed skills.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-work-mode.webp" aria-label="Open full-size image · Work modes in the sample">
+                <img src="project-images/skills-work-mode.webp" width="1346" height="494" alt="Charts showing the share of on-site, remote, and hybrid postings." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Work modes in the sample</strong>
+                <p>On-site roles were most common, followed by remote and hybrid roles.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-regression.webp" aria-label="Open full-size image · Work mode and number of skills">
+                <img src="project-images/skills-regression.webp" width="820" height="528" alt="Regression plot with a nearly flat line." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Work mode and number of skills</strong>
+                <p>The fitted line showed a weak relationship in this sample.</p>
+              </figcaption>
+            </figure>
+            <figure class="research-figure">
+              <a class="research-image" href="project-images/skills-anova.webp" aria-label="Open full-size image · Comparing skill counts by role">
+                <img src="project-images/skills-anova.webp" width="1180" height="565" alt="ANOVA table comparing the two groups." loading="lazy" decoding="async">
+                <span class="research-zoom" aria-hidden="true">
+                  <span class="external-arrow"></span>
+                </span>
+              </a>
+              <figcaption>
+                <strong>Comparing skill counts by role</strong>
+                <p>In the subset used for the test, the ANOVA found a difference in average skill counts between IT and data roles.</p>
+              </figcaption>
+            </figure>
+          </div>
         </section>
       </article>
-      <article id="ba2" class="case case-brief" aria-labelledby="ba2-title">
-        <div class="case-intro">
+      <article id="ba2" class="case" aria-labelledby="ba2-title">
+        <header class="case-header">
+          <p class="eyebrow"><bdi dir="ltr">03</bdi> · Exploratory analysis</p>
           <h2 id="ba2-title">BA2 — Job demand and candidate experience</h2>
+        </header>
+        <figure class="project-visual comparison-visual">
+          <figcaption>How I compared the two sources</figcaption>
+          <ul class="comparison-inputs">
+            <li>Demand in job postings</li>
+            <li>Experience recorded by candidates</li>
+          </ul>
+          <span class="comparison-arrow" aria-hidden="true">↓</span>
+          <p class="comparison-result">Compare by job category</p>
+        </figure>
+        <div class="case-intro">
           <p>I compared demand in job postings with the experience recorded by candidates, grouped by job category.</p>
           <p>The comparison helps identify categories to investigate further. Establishing a labor shortage would require additional evidence.</p>
         </div>
