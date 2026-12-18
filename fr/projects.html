@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Rapports sur le recrutement, étude Excel sur les compétences recherchées et comparaison des offres et de l’expérience déclarée par les candidats.">
+  <script defer src="../analytics.js"></script>
   <script src="../appearance.js"></script><meta name="theme-color" content="#faf6ef">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projets d’analyse de données — Leen Mustafa">
@@ -24,13 +25,13 @@
       <h1>Projets d’analyse de données</h1>
       <p class="intro">Rapports sur le recrutement, étude des compétences recherchées et comparaison de la demande d’emploi avec l’expérience déclarée par les candidats.</p>
       <div class="actions project-jump">
-        <a href="#recruitment" class="button outline">
+        <a href="#recruitment" class="button outline" data-analytics-event="project_open" data-analytics-item="recruitment">
           <bdi dir="ltr">01</bdi> Tableau de bord du recrutement <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#skills-demand" class="button outline">
+        <a href="#skills-demand" class="button outline" data-analytics-event="project_open" data-analytics-item="skills-demand">
           <bdi dir="ltr">02</bdi> Étude des compétences recherchées <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#ba2" class="button outline">
+        <a href="#ba2" class="button outline" data-analytics-event="project_open" data-analytics-item="ba2">
           <bdi dir="ltr">03</bdi> Étude de cas BA2 <span aria-hidden="true">↓</span>
         </a>
       </div>
@@ -71,7 +72,7 @@
           <h2 id="skills-title">Compétences recherchées dans les métiers de l’informatique et des données en Syrie</h2>
         </header>
         <figure class="project-visual research-figure research-lead">
-          <a class="research-image" href="../project-images/skills-research-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées dans les métiers de la donnée">
+          <a class="research-image" href="../project-images/skills-research-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées dans les métiers de la donnée" data-analytics-event="project_image_open" data-analytics-item="skills-research-chart">
             <img src="../project-images/skills-research-chart.webp" width="1196" height="694" alt="Graphique des compétences citées dans les offres liées aux données. Excel avancé arrive en tête avec 15 offres, suivi du nettoyage des données avec 12 et de la visualisation avec 10." loading="lazy" decoding="async">
             <span class="research-zoom" aria-hidden="true">
               <span class="external-arrow"></span>
@@ -96,7 +97,7 @@
           <h3 id="research-visuals">Graphiques de l’étude</h3>
           <div class="research-grid">
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-method.webp" aria-label="Ouvrir l’image en taille réelle · Codage des offres">
+              <a class="research-image" href="../project-images/skills-method.webp" aria-label="Ouvrir l’image en taille réelle · Codage des offres" data-analytics-event="project_image_open" data-analytics-item="skills-method">
                 <img src="../project-images/skills-method.webp" width="1077" height="606" alt="Schéma des trois catégories utilisées pour coder le contenu des offres." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -108,7 +109,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-role-mix.webp" aria-label="Ouvrir l’image en taille réelle · Postes informatiques et data dans l’échantillon">
+              <a class="research-image" href="../project-images/skills-role-mix.webp" aria-label="Ouvrir l’image en taille réelle · Postes informatiques et data dans l’échantillon" data-analytics-event="project_image_open" data-analytics-item="skills-role-mix">
                 <img src="../project-images/skills-role-mix.webp" width="587" height="663" alt="Diagramme circulaire comparant les parts des offres informatiques et data." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -120,7 +121,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-it-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées en informatique">
+              <a class="research-image" href="../project-images/skills-it-chart.webp" aria-label="Ouvrir l’image en taille réelle · Compétences les plus recherchées en informatique" data-analytics-event="project_image_open" data-analytics-item="skills-it-chart">
                 <img src="../project-images/skills-it-chart.webp" width="1159" height="691" alt="Graphique en barres comparant la fréquence des compétences informatiques." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -132,7 +133,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-work-mode.webp" aria-label="Ouvrir l’image en taille réelle · Modes de travail dans l’échantillon">
+              <a class="research-image" href="../project-images/skills-work-mode.webp" aria-label="Ouvrir l’image en taille réelle · Modes de travail dans l’échantillon" data-analytics-event="project_image_open" data-analytics-item="skills-work-mode">
                 <img src="../project-images/skills-work-mode.webp" width="1346" height="494" alt="Graphiques des parts des offres par mode de travail." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -144,7 +145,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-regression.webp" aria-label="Ouvrir l’image en taille réelle · Mode de travail et nombre de compétences">
+              <a class="research-image" href="../project-images/skills-regression.webp" aria-label="Ouvrir l’image en taille réelle · Mode de travail et nombre de compétences" data-analytics-event="project_image_open" data-analytics-item="skills-regression">
                 <img src="../project-images/skills-regression.webp" width="820" height="528" alt="Graphique de régression avec une droite presque horizontale." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -156,7 +157,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-anova.webp" aria-label="Ouvrir l’image en taille réelle · Nombre de compétences par type de poste">
+              <a class="research-image" href="../project-images/skills-anova.webp" aria-label="Ouvrir l’image en taille réelle · Nombre de compétences par type de poste" data-analytics-event="project_image_open" data-analytics-item="skills-anova">
                 <img src="../project-images/skills-anova.webp" width="1180" height="565" alt="Tableau ANOVA comparant les deux groupes." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -195,7 +196,7 @@
   <footer class="shell site-footer">
     <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="40" height="40" class="brand-mark"><span>Leen Mustafa</span></a>
     <div class="footer-links">
-      <a href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+      <a href="https://www.linkedin.com/in/leenmustafa02/" data-analytics-event="contact_click" data-analytics-item="linkedin">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
       <a href="https://github.com/leenmustafa02">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
       <a href="#top">Retour en haut ↑</a>
     </div>

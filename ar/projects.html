@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="تقارير تحليل التوظيف، ودراسة في Excel عن المهارات المطلوبة، ومقارنة الطلب في إعلانات الوظائف بالخبرة المسجّلة لدى المرشّحين.">
+  <script defer src="../analytics.js"></script>
   <script src="../appearance.js"></script><meta name="theme-color" content="#faf6ef">
   <meta property="og:type" content="website">
   <meta property="og:title" content="مشاريع البيانات — لين مصطفى">
@@ -24,13 +25,13 @@
       <h1>مشاريع البيانات</h1>
       <p class="intro">تقارير عن التوظيف، وبحث عن المهارات المطلوبة، ومقارنة بين الطلب في إعلانات الوظائف والخبرة المسجّلة لدى المرشّحين.</p>
       <div class="actions project-jump">
-        <a href="#recruitment" class="button outline">
+        <a href="#recruitment" class="button outline" data-analytics-event="project_open" data-analytics-item="recruitment">
           <bdi dir="ltr">01</bdi> لوحة أداء التوظيف <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#skills-demand" class="button outline">
+        <a href="#skills-demand" class="button outline" data-analytics-event="project_open" data-analytics-item="skills-demand">
           <bdi dir="ltr">02</bdi> دراسة المهارات المطلوبة <span aria-hidden="true"> ↓</span>
         </a>
-        <a href="#ba2" class="button outline">
+        <a href="#ba2" class="button outline" data-analytics-event="project_open" data-analytics-item="ba2">
           <bdi dir="ltr">03</bdi> دراسة حالة BA2 <span aria-hidden="true">↓</span>
         </a>
       </div>
@@ -71,7 +72,7 @@
           <h2 id="skills-title">المهارات المطلوبة في سوق وظائف التقنية والبيانات في سوريا</h2>
         </header>
         <figure class="project-visual research-figure research-lead">
-          <a class="research-image" href="../project-images/skills-research-chart.webp" aria-label="فتح الصورة بالحجم الكامل · أكثر المهارات طلبًا في وظائف البيانات">
+          <a class="research-image" href="../project-images/skills-research-chart.webp" aria-label="فتح الصورة بالحجم الكامل · أكثر المهارات طلبًا في وظائف البيانات" data-analytics-event="project_image_open" data-analytics-item="skills-research-chart">
             <img src="../project-images/skills-research-chart.webp" width="1196" height="694" alt="رسم يوضّح عدد إعلانات وظائف البيانات لكل مهارة. تصدّر Excel المتقدّم بـ15، تلاه تنظيف البيانات وإعدادها بـ12، ثم أدوات تصوّر البيانات بـ10." loading="lazy" decoding="async">
             <span class="research-zoom" aria-hidden="true">
               <span class="external-arrow"></span>
@@ -96,7 +97,7 @@
           <h3 id="research-visuals">رسوم الدراسة</h3>
           <div class="research-grid">
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-method.webp" aria-label="فتح الصورة بالحجم الكامل · ترميز الإعلانات">
+              <a class="research-image" href="../project-images/skills-method.webp" aria-label="فتح الصورة بالحجم الكامل · ترميز الإعلانات" data-analytics-event="project_image_open" data-analytics-item="skills-method">
                 <img src="../project-images/skills-method.webp" width="1077" height="606" alt="مخطّط يبيّن الفئات الثلاث المستخدمة لتصنيف محتوى الإعلانات." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -108,7 +109,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-role-mix.webp" aria-label="فتح الصورة بالحجم الكامل · وظائف التقنية والبيانات في العيّنة">
+              <a class="research-image" href="../project-images/skills-role-mix.webp" aria-label="فتح الصورة بالحجم الكامل · وظائف التقنية والبيانات في العيّنة" data-analytics-event="project_image_open" data-analytics-item="skills-role-mix">
                 <img src="../project-images/skills-role-mix.webp" width="587" height="663" alt="رسم دائري يقارن حصة إعلانات التقنية مع حصة إعلانات البيانات." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -120,7 +121,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-it-chart.webp" aria-label="فتح الصورة بالحجم الكامل · أكثر المهارات طلبًا في وظائف التقنية">
+              <a class="research-image" href="../project-images/skills-it-chart.webp" aria-label="فتح الصورة بالحجم الكامل · أكثر المهارات طلبًا في وظائف التقنية" data-analytics-event="project_image_open" data-analytics-item="skills-it-chart">
                 <img src="../project-images/skills-it-chart.webp" width="1159" height="691" alt="رسم بالأعمدة يقارن عدد مرات ظهور كل مهارة تقنية." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -132,7 +133,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-work-mode.webp" aria-label="فتح الصورة بالحجم الكامل · أنماط العمل في العيّنة">
+              <a class="research-image" href="../project-images/skills-work-mode.webp" aria-label="فتح الصورة بالحجم الكامل · أنماط العمل في العيّنة" data-analytics-event="project_image_open" data-analytics-item="skills-work-mode">
                 <img src="../project-images/skills-work-mode.webp" width="1346" height="494" alt="رسوم تبيّن نسب الإعلانات حسب نمط العمل." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -144,7 +145,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-regression.webp" aria-label="فتح الصورة بالحجم الكامل · نمط العمل وعدد المهارات">
+              <a class="research-image" href="../project-images/skills-regression.webp" aria-label="فتح الصورة بالحجم الكامل · نمط العمل وعدد المهارات" data-analytics-event="project_image_open" data-analytics-item="skills-regression">
                 <img src="../project-images/skills-regression.webp" width="820" height="528" alt="رسم انحدار بخط شبه أفقي." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -156,7 +157,7 @@
               </figcaption>
             </figure>
             <figure class="research-figure">
-              <a class="research-image" href="../project-images/skills-anova.webp" aria-label="فتح الصورة بالحجم الكامل · مقارنة عدد المهارات حسب نوع الوظيفة">
+              <a class="research-image" href="../project-images/skills-anova.webp" aria-label="فتح الصورة بالحجم الكامل · مقارنة عدد المهارات حسب نوع الوظيفة" data-analytics-event="project_image_open" data-analytics-item="skills-anova">
                 <img src="../project-images/skills-anova.webp" width="1180" height="565" alt="جدول تحليل التباين للمقارنة بين المجموعتين." loading="lazy" decoding="async">
                 <span class="research-zoom" aria-hidden="true">
                   <span class="external-arrow"></span>
@@ -195,7 +196,7 @@
   <footer class="shell site-footer">
     <a class="wordmark" href="index.html"><img src="../logo-mark.png" alt="" width="40" height="40" class="brand-mark"><span>لين مصطفى</span></a>
     <div class="footer-links">
-      <a href="https://www.linkedin.com/in/leenmustafa02/">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+      <a href="https://www.linkedin.com/in/leenmustafa02/" data-analytics-event="contact_click" data-analytics-item="linkedin">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
       <a href="https://github.com/leenmustafa02">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
       <a href="#top">العودة إلى الأعلى ↑</a>
     </div>
