@@ -1,8 +1,8 @@
 # Leen Mustafa — Portfolio
 
-Static, trilingual portfolio for GitHub Pages. English pages live at the root, Arabic pages in `ar/` and French pages in `fr/`. Keep navigation between equivalent pages and update each language when project or contact information changes.
+Static, trilingual portfolio published on Netlify and GitHub Pages. English pages live at the root, Arabic pages in `ar/` and French pages in `fr/`. Keep navigation between equivalent pages and update each language when project or contact information changes.
 
-All versions share `portfolio.css`, locally hosted fonts, the portrait and logo, and the English CV PDF. All site paths are relative and no build step is required.
+All versions share `portfolio.css`, locally hosted fonts, the portrait and logo, and the English CV PDF. Navigation and asset paths are relative, and no build step is required. Search and social metadata uses Netlify as the canonical public URL. Keep the canonical and language links in sync with `sitemap.xml` when adding or moving pages.
 
 GitHub Pages publishes from the root of `main`. To connect a custom domain later, configure it in **Settings → Pages**, then set the DNS records provided by GitHub.
 
@@ -24,3 +24,7 @@ Tool icon sources:
 - Excel, Word, and PowerPoint: https://www.microsoft.com/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/
 - Google Apps Script: https://www.gstatic.com/images/branding/product/2x/apps_script_48dp.png
 - n8n: https://github.com/n8n-io/n8n/blob/master/assets/n8n-logo.png
+- Tableau: https://www.tableau.com/themes/custom/tableau_www/logo.v2.svg
+- Google Data Studio: https://ssl.gstatic.com/analytics-lego/svg/ic_data_studio.svg
+- Google Sheets: https://www.gstatic.com/images/branding/product/2x/sheets_2020q4_64dp.png
+- JavaScript: https://github.com/voodootikigod/logo.js/blob/master/js.png. The community logo is licensed under the [MIT License](tool-icons/javascript.LICENSE.txt).
