@@ -28,3 +28,9 @@ Tool icon sources:
 - Google Data Studio: https://ssl.gstatic.com/analytics-lego/svg/ic_data_studio.svg
 - Google Sheets: https://www.gstatic.com/images/branding/product/2x/sheets_2020q4_64dp.png
 - JavaScript: https://github.com/voodootikigod/logo.js/blob/master/js.png. The community logo is licensed under the [MIT License](tool-icons/javascript.LICENSE.txt).
+- KoboToolbox and KoboCollect: https://support.kobotoolbox.org/_static/favicon.png
+- ODK Collect and ODK Central: https://getodk.org/assets/svg/logo.svg
+- Google Forms: https://www.gstatic.com/images/branding/product/2x/forms_2020q4_64dp.png
+- Microsoft Forms: https://commons.wikimedia.org/wiki/File:Microsoft_Forms_(2025-present).svg
+- IBM SPSS Statistics: https://en.wikipedia.org/wiki/File:IBM_SPSS_v23.png
+- XLSForm uses the Excel icon for the spreadsheet format.

@@ -568,9 +568,15 @@ img { display: block; max-width: 100%; }
 .skill-tools small { display: block; margin-top: .2rem; color: var(--quiet); font-size: .76rem; font-weight: 500; }
 .skill-learning { font-size: .85rem; }
 .skill-links { display: flex; flex-wrap: wrap; gap: .4rem .75rem; margin-top: auto; padding-top: .25rem; }
+.collection-card { grid-column: 1 / -1; }
+.collection-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; width: 100%; margin-top: .25rem; }
+.collection-grid > section { display: grid; grid-template-rows: auto 1fr auto; gap: .45rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
+.collection-grid h4 { margin: 0; font-size: 1rem; }
+.collection-grid p { font-size: .88rem; }
+.collection-grid .skill-tools { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.3rem), 1fr)); margin-top: .35rem; }
 
 @media (max-width: 760px) {
   .freelance-section { grid-template-columns: minmax(0, 1fr); }
-  .skill-grid { grid-template-columns: minmax(0, 1fr); }
+  .skill-grid, .collection-grid { grid-template-columns: minmax(0, 1fr); }
 }
 .training-tools { margin-block: .6rem; }
